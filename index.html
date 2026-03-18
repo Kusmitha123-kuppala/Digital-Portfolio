@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kusmitha Portfolio</title>
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#020617;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+position:relative;
+z-index:5;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#00eaff;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:35px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#b6c2cf;
+font-size:16px;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#00eaff;
+}
+
+/* CONTACT BUTTON */
+
+.contact-btn{
+padding:10px 26px;
+border-radius:30px;
+border:1px solid rgba(255,200,120,0.4);
+color:#e6b980;
+text-decoration:none;
+font-size:15px;
+background:#111;
+transition:0.3s;
+}
+
+.contact-btn:hover{
+background:#1a1a1a;
+border:1px solid #e6b980;
+box-shadow:0 0 10px rgba(230,185,128,0.5);
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px;
+min-height:90vh;
+position:relative;
+z-index:5;
+}
+
+.hero-text{
+max-width:650px;
+}
+
+.hero-text h1{
+font-size:64px;
+line-height:1.2;
+}
+
+.hero-text span{
+color:#00eaff;
+}
+
+.hero-text p{
+margin-top:25px;
+font-size:18px;
+color:#9aa7b5;
+}
+
+/* OPPORTUNITY BADGE */
+
+.opportunity{
+display:inline-flex;
+align-items:center;
+gap:10px;
+padding:8px 18px;
+border-radius:30px;
+border:1px solid #00eaff;
+color:#00eaff;
+font-size:14px;
+margin-bottom:20px;
+background:rgba(0,234,255,0.08);
+}
+
+.dot{
+width:10px;
+height:10px;
+background:#22c55e;
+border-radius:50%;
+box-shadow:0 0 10px #22c55e;
+animation:pulseDot 1.5s infinite;
+}
+
+@keyframes pulseDot{
+0%{transform:scale(1);}
+50%{transform:scale(1.4);}
+100%{transform:scale(1);}
+}
+
+/* BUTTONS */
+
+.action-row{
+display:flex;
+align-items:center;
+gap:20px;
+margin-top:35px;
+flex-wrap:wrap;
+}
+
+.btn{
+background:#00eaff;
+padding:14px 26px;
+border-radius:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 0 20px #00eaff;
+}
+
+.btn-outline{
+border:2px solid #00eaff;
+padding:12px 26px;
+border-radius:10px;
+text-decoration:none;
+color:#00eaff;
+transition:0.3s;
+}
+
+.btn-outline:hover{
+background:#00eaff;
+color:black;
+box-shadow:0 0 20px #00eaff;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons{
+display:flex;
+gap:15px;
+}
+
+.icon-circle{
+width:45px;
+height:45px;
+border-radius:50%;
+border:2px solid #00eaff;
+display:flex;
+align-items:center;
+justify-content:center;
+transition:0.3s;
+}
+
+.icon-circle img{
+width:22px;
+height:22px;
+filter:invert(1);
+}
+
+.icon-circle:hover{
+background:#00eaff;
+transform:scale(1.1);
+box-shadow:0 0 15px #00eaff;
+}
+
+/* PROFILE IMAGE */
+
+.hero-image{
+width:380px;
+height:380px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.profile{
+width:320px;
+height:320px;
+border-radius:50%;
+border:8px solid #00eaff;
+box-shadow:0 0 60px rgba(0,234,255,0.7);
+object-fit:cover;
+}
+
+/* FLOATING ICONS */
+
+.floating-icons img{
+position:absolute;
+width:55px;
+opacity:0.45;
+animation:float 35s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh) rotate(0deg);}
+100%{transform:translateY(-10vh) rotate(360deg);}
+}
+
+/* ABOUT SECTION */
+
+.about{
+padding:120px 80px;
+}
+
+.intro-label{
+color:#7aa8c6;
+letter-spacing:2px;
+font-size:14px;
+margin-bottom:10px;
+}
+
+.about-title{
+font-size:60px;
+margin-bottom:40px;
+}
+
+.about-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.about-text{
+flex:1;
+font-size:18px;
+line-height:1.8;
+color:#9aa7b5;
+}
+
+.about-text p{
+margin-bottom:20px;
+}
+
+.about-image img{
+width:520px;
+max-width:100%;
+border-radius:12px;
+box-shadow:0 0 30px rgba(0,234,255,0.3);
+transition:0.4s;
+}
+
+.about-image img:hover{
+transform:scale(1.03);
+box-shadow:0 0 40px rgba(0,234,255,0.6);
+}
+
+.about-cards{
+margin-top:60px;
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.about-card{
+background:#0b1220;
+padding:40px;
+border-radius:18px;
+flex:1;
+min-width:260px;
+text-align:center;
+transition:.3s;
+border:1px solid rgba(0,234,255,0.2);
+}
+
+.about-card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px rgba(0,234,255,0.4);
+}
+
+.about-card h3{
+font-size:22px;
+margin-bottom:15px;
+}
+
+.about-card p{
+color:#9aa7b5;
+}
+
+
+/* SKILLS SECTION */
+
+.skills{
+padding:120px 80px;
+background:#020617;
+color:white;
+}
+
+.skills-title{
+text-align:center;
+font-size:50px;
+margin-bottom:70px;
+color:white;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:40px;
+}
+
+/* CARD */
+
+.skill-card{
+background:#0b1220;
+border-radius:25px;
+padding:35px;
+border:1px solid rgba(0,234,255,0.15);
+transition:0.35s;
+}
+
+.skill-card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px rgba(0,234,255,0.35);
+border:1px solid rgba(0,234,255,0.35);
+}
+
+/* HEADER */
+
+.skill-header{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:25px;
+}
+
+.skill-header h3{
+font-size:22px;
+color:#e2e8f0;
+}
+
+/* ICON */
+
+.skill-icon{
+width:45px;
+height:45px;
+border-radius:12px;
+display:flex;
+align-items:center;
+justify-content:center;
+background:rgba(0,234,255,0.08);
+border:1px solid rgba(0,234,255,0.25);
+}
+
+.skill-icon img{
+width:24px;
+filter:brightness(1.2);
+}
+
+/* TAGS */
+
+.skill-tags{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.skill-tag{
+display:flex;
+align-items:center;
+gap:8px;
+padding:8px 14px;
+background:#111827;
+border-radius:10px;
+font-size:13px;
+font-weight:600;
+color:#cbd5e1;
+border:1px solid rgba(0,234,255,0.15);
+transition:0.3s;
+}
+
+.skill-tag img{
+width:16px;
+}
+
+.skill-tag:hover{
+background:#00eaff;
+color:black;
+transform:scale(1.05);
+box-shadow:0 0 12px #00eaff;
+}
+
+
+
+/* PROJECTS SECTION */
+
+body{background:#020617;color:white;font-family:Arial;margin:0}
+.projects{padding:60px 10%}
+.projects-title{text-align:center;font-size:32px;margin-bottom:30px}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+@media(max-width:900px){.projects-grid{grid-template-columns:1fr}}
+
+.card{background:#0f172a;border-radius:15px;overflow:hidden;border:1px solid #1e293b;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 25px rgba(14,165,233,.3)}
+
+.card img{width:100%;height:180px;object-fit:cover}
+.card-content{padding:15px}
+.card h2{font-size:18px;margin-bottom:10px}
+.section{margin-bottom:10px}
+.section h3{color:#38bdf8;font-size:14px;margin-bottom:4px}
+.section p, .section li{font-size:13px;color:#cbd5f5}
+
+.tech span{display:inline-block;background:#1e293b;color:#38bdf8;padding:4px 10px;border-radius:20px;font-size:11px;margin:3px}
+
+.btns{margin-top:10px}
+.btn{display:inline-block;padding:8px 14px;border-radius:20px;background:#0ea5e9;color:white;text-decoration:none;font-size:12px}
+
+
+/* CERTIFICATES SECTION */
+/* ===== CERTIFICATES (PROJECT STYLE) ===== */
+
+.certificates-section {
+  padding: 80px 10%;
+  background: #020617; 
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: #4db5ff;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.certificates-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* CARD (same as project cards) */
+.certificate-card {
+  background: linear-gradient(145deg, #0f1c2e, #16263a);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  border: 1px solid rgba(77, 181, 255, 0.15);
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* IMAGE */
+.certificate-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.cert-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.cert-content h3 {
+  font-size: 1.2rem;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.cert-content p {
+  color: #4db5ff;
+  font-size: 0.9rem;
+}
+
+/* HOVER EFFECT (same glow as projects) */
+.certificate-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border: 1px solid #4db5ff;
+  box-shadow: 0 0 25px rgba(77, 181, 255, 0.4);
+}
+
+/* ================= MODAL ================= */
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  padding-top: 50px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+  display: block;
+  margin: auto;
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+
+.journey-section {
+  padding: 70px 8%;
+  background: #020617;
+  overflow: hidden;
+}
+
+.section-title {
+  font-size: 28px;
+  color: #e5e7eb;
+  margin-bottom: 30px;
+}
+
+/* Horizontal scroll (slider feel) */
+.journey-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+/* Hide scrollbar */
+.journey-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Cards */
+.journey-card {
+  min-width: 260px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(59,130,246,0.2);
+  border-radius: 16px;
+  padding: 25px;
+  color: #e5e7eb;
+  transition: 0.4s;
+  backdrop-filter: blur(10px);
+
+  /* Animation */
+  opacity: 0;
+  transform: translateY(40px);
+  animation: slideUp 0.8s forwards;
+}
+
+/* Delay animation for each card */
+.journey-card:nth-child(1) { animation-delay: 0.1s; }
+.journey-card:nth-child(2) { animation-delay: 0.3s; }
+.journey-card:nth-child(3) { animation-delay: 0.5s; }
+.journey-card:nth-child(4) { animation-delay: 0.7s; }
+.journey-card:nth-child(5) { animation-delay: 0.9s; }
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.journey-icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.journey-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.journey-card p {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+
+
+/* Hover effect */
+.journey-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  border-color: #3b82f6;
+  box-shadow: 0 0 25px rgba(59,130,246,0.3);
+}
+
+/* ACHIEVEMENTS SECTION */
+
+.achievements {
+  padding: 60px 10%;
+  background: #020617; /* SAME as projects */
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+@media(max-width:900px){
+  .achievements-grid{
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* GLOBAL BACKGROUND MATCH */
+
+.edu-section {
+  background: #020617;
+  padding: 100px 20px;
+  display: flex;              /* ✅ ADD */
+  flex-direction: column;     /* ✅ ADD */
+  align-items: center;        /* ✅ ADD (centers horizontally) */
+}
+
+/* FIX TITLE ALIGNMENT */
+.edu-title {
+  width: 100%;
+  text-align: center;         /* ✅ force center */
+  margin-bottom: 80px;
+}
+
+/* MAIN CONTAINER */
+.edu-wrapper {
+  position: relative;
+  width: 700px;
+  height: 420px;
+  margin: 0 auto;             /* ✅ center block */
+}
+/* 🎓 ICON */
+.edu-icon {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 80px;
+  background: #64ffda;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  color: #020617;
+  box-shadow: 0 0 30px #64ffda;
+}
+
+/* LINES */
+.line.vertical {
+  position: absolute;
+  width: 2px;
+  height: 250px;
+  background: #64ffda;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.line.horizontal {
+  position: absolute;
+  width: 320px;
+  height: 2px;
+  background: #64ffda;
+  top: 160px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* CARDS */
+.edu-card {
+  position: absolute;
+  width: 250px;
+  padding: 20px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(100,255,218,0.3);
+  color: #e2e8f0;
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* TEXT */
+.edu-card h3 {
+  color: #64ffda;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.edu-card p {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.edu-card span {
+  font-weight: bold;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* POSITIONS */
+.left {
+  top: 130px;
+  left: 0;
+}
+
+.right {
+  top: 130px;
+  right: 0;
+}
+
+.bottom {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 2px solid #64ffda;
+  box-shadow: 0 0 25px #64ffda;
+}
+
+/* HOVER */
+.edu-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #64ffda;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+  .edu-wrapper {
+    width: 100%;
+    height: auto;
+  }
+
+  .edu-card {
+    position: static;
+    margin: 20px auto;
+  }
+
+  .line {
+    display: none;
+  }
+}
+  
+
+
+
+
+
+.contact-section {
+  background: #020617;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact-title {
+  color: #64ffda;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+/* SIDE BY SIDE */
+.contact-wrapper {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+/* BOTH CARDS */
+.contact-card {
+  background: rgba(15, 23, 42, 0.8);
+  padding: 25px;
+  border-radius: 16px;
+  width: 350px; /* ✅ NOT TOO BIG */
+  border: 1px solid rgba(100,255,218,0.2);
+  transition: 0.3s;
+}
+
+/* HOVER */
+.contact-card:hover {
+  box-shadow: 0 0 20px rgba(100,255,218,0.4);
+}
+
+/* CONTACT ITEMS */
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  background: rgba(2, 6, 23, 0.7);
+  transition: 0.3s;
+}
+
+.info-item:hover {
+  transform: translateY(-3px);
+}
+
+/* ICON */
+.icon {
+  width: 45px;
+  height: 45px;
+  background: #111827;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64ffda;
+}
+
+/* ACTIVE PHONE */
+.info-item.active {
+  border: 1px solid #8b5cf6;
+  box-shadow: 0 0 12px rgba(139,92,246,0.6);
+}
+
+/* TEXT */
+.contact-card h3 {
+  color: #64ffda;
+  margin-bottom: 20px;
+}
+
+.contact-card h4 {
+  color: white;
+  margin: 0;
+}
+
+.contact-card p {
+  color: #9ca3af;
+  margin: 0;
+}
+
+.contact-card a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+/* FORM */
+.form-card input,
+.form-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #020617;
+  color: white;
+}
+
+.form-card textarea {
+  height: 100px;
+}
+
+.form-card button {
+  width: 100%;
+  padding: 12px;
+  background: #64ffda;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-card button:hover {
+  box-shadow: 0 0 15px #64ffda;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING ICONS -->
+
+<div class="floating-icons">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="left:5%; animation-delay:0s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" style="left:15%; animation-delay:5s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="left:25%; animation-delay:10s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="left:35%; animation-delay:15s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" style="left:45%; animation-delay:8s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="left:55%; animation-delay:12s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="left:75%; animation-delay:7s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="left:85%; animation-delay:18s;">
+
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">KK</div>
+
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#achievements">Achievements</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<a href="#" class="contact-btn">Get in touch</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<div class="opportunity">
+<div class="dot"></div>
+Open to Opportunities
+</div>
+
+<h1>Hi, I'm <span id="typing-name" ></span> 👋 </h1>
+
+<p>
+A passionate software developer and tech enthusiast building scalable and innovative solutions. Currently exploring DevOps tools and developing cloud-based full stack applications.
+</p>
+
+<div class="action-row">
+
+<a href="resume.pdf" class="btn" target="_blank">Download Resume</a>
+
+<div class="social-icons">
+
+<a href="https://www.linkedin.com/" target="_blank">
+<div class="icon-circle">
+<img src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
+</div>
+</a>
+
+<a href="https://github.com/" target="_blank">
+<div class="icon-circle">
+<img src="https://cdn-icons-png.flaticon.com/512/25/25231.png">
+</div>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+<img class="profile" src="profile.jpg">
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<div class="intro-label">INTRODUCTION</div>
+<h2 class="about-title">About Me</h2>
+
+<div class="about-container">
+
+<div class="about-text">
+
+<p>
+I'm a B.Tech Computer Science & Engineering student at Lovely Professional University, passionate about building scalable systems and solving real-world problems through technology.
+</p>
+
+<p>
+Currently, I'm focusing on strengthening my knowledge in Cloud Computing, DevOps, and Full Stack Development. I enjoy exploring modern tools and technologies that help create efficient, reliable, and scalable software solutions.
+</p>
+
+<p>
+I strongly believe in continuous learning and improving step by step by building practical projects. I'm always looking for opportunities where I can learn, grow, and contribute to impactful technology solutions.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="devops-engineer.webp">
+</div>
+
+</div>
+
+<div class="floating-icons">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="left:5%; animation-delay:0s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="left:35%; animation-delay:15s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="left:55%; animation-delay:12s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="left:85%; animation-delay:18s;">
+
+</div>
+
+
+<div class="about-cards">
+
+<div class="about-card">
+<h3>☁️ Cloud & DevOps</h3>
+<p>Interested in cloud computing, automation and scalable systems.</p>
+</div>
+
+<div class="about-card">
+<h3>💻 Software Developer</h3>
+<p>Building modern full-stack web applications using React and Node.</p>
+</div>
+
+</div>
+
+</section>
+\
+<!-- SKILLS SECTION -->
+
+<section id="skills" class="skills">
+
+<h2 class="skills-title">Skills & Technologies</h2>
+
+<div class="skills-grid">
+
+<!-- Web UI  -->
+
+<div class="skill-card">
+
+<div class="skill-header">
+<div class="skill-icon" style="background:#10b981">
+<img src="https://cdn-icons-png.flaticon.com/512/841/841364.png">
+</div>
+<h3>Web, UI & Languages</h3>
+</div>
+
+<div class="skill-tags">
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+  Python
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+  Java
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
+  C++
+</div>
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+React JS
+</div>
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+HTML5 / CSS3
+</div>
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+JavaScript
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Backend -->
+
+<div class="skill-card">
+
+<div class="skill-header">
+<div class="skill-icon" style="background:#9333ea">
+<img src="https://cdn-icons-png.flaticon.com/512/4257/4257483.png">
+</div>
+<h3>Backend & APIs</h3>
+</div>
+
+<div class="skill-tags">
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+Node JS
+</div>
+
+<div class="skill-tag">
+<img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png">
+REST APIs
+</div>
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-original.svg">
+JSON
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Data -->
+
+<div class="skill-card">
+
+<div class="skill-header">
+<div class="skill-icon" style="background:#f97316">
+<img src="https://cdn-icons-png.flaticon.com/512/2772/2772128.png">
+</div>
+<h3>Data Management</h3>
+</div>
+
+<div class="skill-tags">
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+SQL
+</div>
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+MongoDB
+</div>
+
+</div>
+
+</div>
+
+
+<!-- DevOps -->
+
+<div class="skill-card">
+
+<div class="skill-header">
+<div class="skill-icon" style="background:#0ea5e9">
+<img src="https://cdn-icons-png.flaticon.com/512/906/906324.png">
+</div>
+<h2>DevOps & Tools</h2>
+</div>
+
+<div class="skill-tags">
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
+  AWS
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg">
+  Linux
+</div>
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+Git
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+  Docker
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg">
+  Kubernetes
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg">
+  Jenkins
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg">
+  Azure
+</div>
+
+</div>
+
+</div>
+
+<!-- IDE -->
+
+<div class="skill-card">
+
+<div class="skill-header">
+<div class="skill-icon" style="background:#64748b">
+<img src="https://cdn-icons-png.flaticon.com/512/1157/1157109.png">
+</div>
+<h3>IDE</h3>
+</div>
+
+<div class="skill-tags">
+
+<div class="skill-tag">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+VS Code
+</div>
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg">
+  PyCharm
+</div>
+
+
+<div class="skill-tag">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+  GitHub
+</div>
+
+</div>
+
+</div>
+
+<div class="floating-icons">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="left:5%; animation-delay:0s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="left:35%; animation-delay:15s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="left:55%; animation-delay:12s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="left:85%; animation-delay:18s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="left:75%; animation-delay:7s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="left:85%; animation-delay:18s;">
+
+
+</div>
+
+
+<!-- Soft Skills -->
+
+<div class="skill-card">
+
+  <div class="skill-header">
+    <div class="skill-icon" style="background:#f59e0b">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+    </div>
+    <h3>Soft Skills</h3>
+  </div>
+
+  <div class="skill-tags">
+
+    <div class="skill-tag">
+      🔄 Adaptability
+    </div>
+
+    <div class="skill-tag">
+      ⚡ Learning Agility
+    </div>
+
+    <div class="skill-tag">
+      ⏱️ Time Management
+    </div>
+
+    <div class="skill-tag">
+      🤝 Team Player
+    </div>
+
+  </div>
+
+</div>
+
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects" class="projects">
+<h2 class="projects-title">Featured Projects</h2>
+
+<div class="projects-grid">
+
+<!-- PROJECT 1 -->
+<div class="card">
+<img src="deadlock.png">
+<div class="card-content">
+<h2>⚙️ Deadlock Detection System</h2>
+
+<div class="section">
+<h3>Problem:</h3>
+<p>Operating system students struggle to identify deadlocks due to complex dependencies.</p>
+</div>
+
+<div class="section">
+<h3>Solution:</h3>
+<p>Analyzes allocation and request matrices to detect deadlocks.</p>
+</div>
+
+<div class="section">
+<h3>My Role:</h3>
+<p>Frontend Developer – Built UI and matrix interaction.</p>
+</div>
+
+<div class="section">
+<h3>Highlights:</h3>
+<ul>
+<li>Matrix system</li>
+<li>Deadlock logic</li>
+<li>Clean UI</li>
+<li>Interactive inputs</li>
+</ul>
+</div>
+
+<div class="tech">
+<span>HTML</span><span>CSS</span><span>JS</span><span>React</span>
+</div>
+
+<div class="btns">
+<a href="https://github.com/Kusmitha123-kuppala/DEADLOCK-DETECTOR"_blank" class="btn">GitHub</a>
+
+</div>
+</div>
+</div>
+
+<!-- PROJECT 2 -->
+<div class="card">
+  <img src="food-expense.png">
+  <div class="card-content">
+    <h2>🍔 Food Expense Tracker</h2>
+
+    <div class="section">
+      <h3>Problem:</h3>
+      <p>People find it difficult to track daily food expenses and often overspend without realizing.</p>
+    </div>
+
+    <div class="section">
+      <h3>Solution:</h3>
+      <p>Tracks daily food spending, categorizes expenses, and provides insights to manage budgets effectively.</p>
+    </div>
+
+    <div class="section">
+      <h3>Highlights:</h3>
+      <ul>
+        <li>Expense logging system</li>
+        <li>Category-wise tracking</li>
+        <li>Real-time total calculation</li>
+        <li>User-friendly interface</li>
+      </ul>
+    </div>
+
+    <div class="tech">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+    </div> 
+
+    <div class="btns">
+      <a href="https://github.com/Kusmitha123-kuppala/FOOD-EXPENSE-TRACKER" target="_blank" class="btn">GitHub</a>
+      <a href="https://food-expense-tracker-beige.vercel.app/" target="_blank" class="btn">Live Demo</a>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT 3 -->
+<div class="card">
+  <img src="student-management.png">
+  <div class="card-content">
+    <h2>🎓 Student Management System</h2>
+
+    <div class="section">
+      <h3>Problem:</h3>
+      <p>Managing student records manually is time-consuming and prone to errors.</p>
+    </div>
+
+    <div class="section">
+      <h3>Solution:</h3>
+      <p>Provides a centralized system to manage student data, including adding, updating, and tracking records efficiently.</p>
+    </div>
+
+    <div class="section">
+      <h3>Highlights:</h3>
+      <ul>
+        <li>CRUD operations for student records</li>
+        <li>Organized data management</li>
+        <li>Responsive and clean UI</li>
+        <li>Real-time updates</li>
+      </ul>
+    </div>
+
+    <div class="tech">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+    </div> 
+
+    <div class="btns">
+      <a href="https://github.com/Kusmitha123-kuppala/STUDENT-MANAGEMENT-DEVOPS" target="_blank" class="btn">GitHub</a>
+      <a href="https://student-management-uluh.onrender.com" target="_blank" class="btn">Live Demo</a>
+    </div>
+  </div>
+</div>
+</section>
+
+
+
+<!-- CERTIFICATES SECTION -->
+
+<!-- ================= CERTIFICATES SECTION START ================= -->
+<section id="certificates" class="certificates-section">
+
+  <h2 class="section-title">Certificates</h2>
+
+  <div class="certificates-container">
+
+    <div class="certificate-card">
+      <img src="cert1.png" onclick="openModal(this.src)">
+      <h4> Python (Basic)</h4>
+      <p>Hacker Rank</p>
+    </div>
+
+    <div class="certificate-card highlight">
+      <img src="cert2.png" onclick="openModal(this.src)">
+      <h4> AI Foundations Associate </h4>
+      <p>Oracle</p>
+    </div>
+
+    <div class="certificate-card">
+      <img src="cert3.png" onclick="openModal(this.src)">
+      <h3>Privacy and security in social media</h3>
+      <p>NPTEL Swayam</p>
+    </div>
+
+    <div class="certificate-card">
+      <img src="cert4.png" onclick="openModal(this.src)">
+      <h3>Fundamentals of Network Communication</h3>
+      <p>Coursera</p>
+    </div>
+
+<div class="floating-icons">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="left:5%; animation-delay:0s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="left:35%; animation-delay:15s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="left:55%; animation-delay:12s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="left:85%; animation-delay:18s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="left:75%; animation-delay:7s;">
+
+</div>
+
+    <div class="certificate-card">
+      <img src="cert5.png" onclick="openModal(this.src)">
+      <h3>Full Stack development in React & Node</h3>
+      <p>LPU</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= MODAL POPUP ================= -->
+<div id="certModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImg">
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+function openModal(src) {
+  document.getElementById("certModal").style.display = "block";
+  document.getElementById("modalImg").src = src;
+}
+
+document.querySelector(".close").onclick = function() {
+  document.getElementById("certModal").style.display = "none";
+};
+</script>
+
+
+<section class="journey-section">
+
+  <h2 class="section-title">My Journey in Tech 
+	<span class="arrow">→</span>
+  </h2>
+  <div class="journey-container">
+
+    <div class="journey-card">
+      <div class="journey-icon">🚀</div>
+      <h3>Started with Curiosity</h3>
+      <p>My journey began with curiosity and a passion for building real-world solutions.</p>
+    </div>
+
+    <div class="journey-card">
+      <div class="journey-icon">💻</div>
+      <h3>Built Foundations</h3>
+      <p>Learned programming fundamentals and explored Full Stack Development.</p>
+    </div>
+
+    <div class="journey-card">
+      <div class="journey-icon">☁️</div>
+      <h3>Explored Cloud & DevOps</h3>
+      <p>Dived into Cloud Computing, DevOps, and scalable system design.</p>
+    </div>
+
+    <div class="journey-card">
+      <div class="journey-icon">🔁</div>
+      <h3>Growth Approach</h3>
+      <p> Explore → Learn → Implement to continuously improve.</p>
+    </div>
+
+    <div class="journey-card">
+      <div class="journey-icon">🎯</div>
+      <h3>Current Focus</h3>
+      <p>Working towards becoming a DevOps Engineer with real-world projects.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<div class="floating-icons">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="left:5%; animation-delay:0s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="left:35%; animation-delay:15s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="left:55%; animation-delay:12s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="left:85%; animation-delay:18s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="left:75%; animation-delay:7s;">
+
+</div>
+
+
+
+<section id="achievements" class="achievements">
+  <h1 class="projects-title">Achievements</h1>
+
+  <div class="achievements-grid">
+
+    <!-- HackerRank -->
+    <div class="card">
+      <img src="hackerrank-badges.png" alt="HackerRank Badges">
+      <div class="card-content">
+        <h2>Hacker Rank Badges</h2>
+
+        <div class="section">
+          <h3>Platform</h3>
+          <p>HackerRank</p>
+        </div>
+
+        <div class="section">
+          <h3>Achievements</h3>
+          <ul>
+            <li>Java Badge ⭐⭐</li>
+            <li>Python Badge ⭐⭐⭐</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Oracle -->
+    <div class="card">
+      <img src="oracle-badge.jpeg" alt="Oracle Badge">
+      <div class="card-content">
+        <h2>Oracle Certified Foundations Associate</h2>
+
+        <div class="section">
+          <h3>Organization</h3>
+          <p>Oracle</p>
+        </div>
+
+        <div class="section">
+          <h3>Description</h3>
+          <p>Oracle Cloud Infrastructure AI Foundations Associate (2025)</p>
+        </div>
+      </div>
+    </div>
+
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImg">
+</div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- ================= Education SECTION START ================= -->
+
+
+
+<section id="education" class="education-section">
+
+  <h1 class="edu-title">Education</h1>
+
+
+  <div class="edu-wrapper">
+
+    <!-- ICON -->
+    <div class="edu-icon">🎓</div>
+
+    <!-- LINES -->
+    <div class="line vertical"></div>
+    <div class="line horizontal"></div>
+
+    <!-- LEFT (Matriculation) -->
+    <div class="edu-card left">
+      <h3>Sri Prakash Vidya-Niketan</h3>
+      <p>Matriculation</p>
+      <span>85%</span>
+    </div>
+
+    <!-- RIGHT (Intermediate) -->
+    <div class="edu-card right">
+      <h3>Sri Prakash Junior College</h3>
+      <p>Intermediate</p>
+      <span>78%</span>
+    </div>
+
+    <!-- BOTTOM (B.Tech) -->
+    <div class="edu-card bottom">
+      <h3>Lovely Professional University</h3>
+      <p>B.Tech - CSE</p>
+      <span>CGPA: 6.5</span>
+    </div>
+
+
+<div class="floating-icons">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" style="left:5%; animation-delay:0s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="left:35%; animation-delay:15s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" style="left:55%; animation-delay:12s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="left:85%; animation-delay:18s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="left:65%; animation-delay:4s;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" style="left:75%; animation-delay:7s;">
+
+</div>
+
+  </div>
+</section>
+
+<!-- ================ Contact info ================= -->
+
+<section id="contact" class="contact-section">
+
+  <h2 class="contact-title">Contact</h2>
+
+  <div class="contact-wrapper">
+
+    <!-- LEFT: CONTACT INFO -->
+    <div class="contact-card info-card">
+
+      <h3>Contact Info</h3>
+
+      <div class="info-item">
+        <div class="icon">📧</div>
+        <div>
+          <h4>Email</h4>
+          <p><a href="mailto:kusmitha74@gmail.com">kusmitha74@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="info-item active">
+        <div class="icon">📞</div>
+        <div>
+          <h4>Phone</h4>
+          <p><a href="tel:+917337296862">+91 73372 96862</a></p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="icon">💼</div>
+        <div>
+          <h4>LinkedIn</h4>
+          <p><a href="https://www.linkedin.com/in/kusumithakuppala/" target="_blank">Connect with me</a></p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="icon">💻</div>
+        <div>
+          <h4>GitHub</h4>
+          <p><a href="https://github.com/Kusmitha123-kuppala" target="_blank">View my repositories</a></p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: GET IN TOUCH -->
+    <div class="contact-card form-card">
+
+      <h3>Get In Touch</h3>
+
+      <p class="contact-text">
+        I'm actively looking for new opportunities. Whether you have a query or a project idea,
+        or just want to say hi — my inbox is always open!
+      </p>
+
+      <form id="contact-form">
+        <input type="text" name="user_name" placeholder="Your Name" required>
+        <input type="email" name="user_email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<script>
+
+new Typed("#typing-name",{
+strings:["Kusmitha"],
+typeSpeed:80,
+showCursor:false
+});
+
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+  emailjs.init("YOUR_PUBLIC_KEY"); // replace
+})();
+
+document.getElementById("contact-form")
+  .addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    emailjs.sendForm("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", this)
+      .then(function() {
+        alert("Message sent successfully ✅");
+      }, function(error) {
+        alert("Failed to send ❌");
+      });
+});
+</script>
+
+</body>
+</html>
